@@ -1,0 +1,23 @@
+git clone https://github.com/occbrondoreymund-hue/chat-app.git
+
+cd chat-app
+
+composer install
+
+npm install
+
+.env
+
+php artisan key:generate
+
+//database
+DB_DATABASE=chat-app
+DB_USERNAME=root
+DB_PASSWORD=
+
+
+php artisan migrate
+
+php artisan serve
+npm run dev
+php artisan reverb:start
